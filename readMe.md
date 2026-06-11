@@ -31,7 +31,13 @@ Then the dynamics are:
 $$M(\theta_1, \theta_2)\begin{pmatrix}\ddot\theta_1 \\ \ddot\theta_2\end{pmatrix} + C(\theta_1, \theta_2, \dot\theta_1, \dot\theta_2) + G(\theta_1,\theta_2) = \begin{pmatrix}F_1 \\ F_2\end{pmatrix} - \beta\begin{pmatrix}\dot\theta_1\\\dot\theta_2\end{pmatrix}$$
 
 with mass matrix:
-$$M(\theta_1, \theta_2) = \begin{pmatrix}a + 2bcos(\theta_2) & c+b~cos(\theta_2) \\ c + b~cos(\theta_2) &  c\end{pmatrix}$$
+$$
+M(\theta_1, \theta_2) =
+\begin{pmatrix}
+a + 2b\cos(\theta_2) & c + b\cos(\theta_2) \\
+c + b\cos(\theta_2) & c
+\end{pmatrix}
+$$
 
 where,
 
