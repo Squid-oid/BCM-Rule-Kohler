@@ -28,14 +28,19 @@ In the double pendulum case I re-use the same indexing $\theta_1$ is the upper j
 Both pendulum links have length $l=2 \mathrm{m}$ ($\mathrm{m}$ for meters), mass $m=1 \mathrm{kg}$ and a centered COM $l_c=1\mathrm{m}$. The moment of inertia of each link is chosen as $I = 1\mathrm{kgm^2}$ with friction in each joint chosen $\beta = 1\frac{1}{s}$. In this case a gravity of $g=9.81 \mathrm{m/s^2}$ is introduced.
 
 Then the dynamics are:
+
 $$M(\theta_1, \theta_2)\begin{pmatrix}\ddot\theta_1 \\ \ddot\theta_2\end{pmatrix} + C(\theta_1, \theta_2, \dot\theta_1, \dot\theta_2) + G(\theta_1,\theta_2) = \begin{pmatrix}F_1 \\ F_2\end{pmatrix} - \beta\begin{pmatrix}\dot\theta_1\\\dot\theta_2\end{pmatrix}$$
 
 with mass matrix:
+
 $$
-\begin{pmatrix}
-1 & 2 \\
-3 & 4
-\end{pmatrix}
+M(\theta_1, \theta_2) =
+\left(
+\begin{array}{cc}
+a + 2b\cos(\theta_2) & c + b\cos(\theta_2) \\
+c + b\cos(\theta_2) & c
+\end{array}
+\right)
 $$
 
 where,
