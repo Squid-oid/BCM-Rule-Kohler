@@ -32,10 +32,9 @@ $$M(\theta_1, \theta_2)\begin{pmatrix}\ddot\theta_1 \\ \ddot\theta_2\end{pmatrix
 
 with mass matrix:
 $$
-M(\theta_1, \theta_2) =
 \begin{pmatrix}
-a + 2b\cos(\theta_2) & c + b\cos(\theta_2) \\
-c + b\cos(\theta_2) & c
+1 & 2 \\
+3 & 4
 \end{pmatrix}
 $$
 
